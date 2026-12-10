@@ -1,0 +1,6 @@
+pandas<3
+numpy
+statsmodels==0.14.4
+scipy<1.16
+matplotlib
+seaborn
