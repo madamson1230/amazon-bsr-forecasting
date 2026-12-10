@@ -83,7 +83,6 @@ The lines stay about 9,000 ranks apart per dollar for the full 90 days. That giv
 | `MSA8200_HEARTSTONE.ipynb` | Full analysis with outputs: Snowflake SQL, stationarity tests, ACF/PACF, models, forecasts, scenarios |
 | `Heart_Stones_BSR_Forecasting_Report.pdf` | Written report |
 | `Heart_Stones_Presentation.pdf` | Presentation slides |
-| `Heart_Stones_Research_Poster.pptx` | Research poster |
 | `images/` | Charts from the notebook |
 
 **Note on the files:** Snowflake notebooks don't export their outputs, so the notebook here was re-run locally on the same data, with only the data-loading step changed (CSV instead of the Snowflake table). The model results match the report and the original Snowflake output exactly. The report also describes some exploratory runs, such as a 30-day seasonal period for the test models; the notebook reflects the final code.
